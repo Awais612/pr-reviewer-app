@@ -2,7 +2,7 @@
 
 Next.js dashboard and GitHub integration for the **AI PR Reviewer & Changelog Bot** — the user-facing half of the product. It handles GitHub OAuth install, receives webhooks, enqueues background jobs, and renders the dashboard and public changelog pages.
 
-Heavy AI work (repo indexing, risk analysis, changelog generation) runs in the companion worker: [`pr-reviewer-worker`](../pr-reviewer-worker).
+Heavy AI work (repo indexing, risk analysis, changelog generation) runs in the companion worker: [`pr-reviewer-worker`](https://github.com/Awais612/pr-reviewer-worker).
 
 ## What it does
 
@@ -48,4 +48,4 @@ See `.env.example` for the full list. Key groups: Supabase URL/keys, GitHub OAut
 
 ## Related
 
-- [`pr-reviewer-worker`](../pr-reviewer-worker) — background worker (indexing, risk analysis, changelog generation)
+- [`pr-reviewer-worker`](https://github.com/Awais612/pr-reviewer-worker) — background worker (indexing, risk analysis, changelog generation)
