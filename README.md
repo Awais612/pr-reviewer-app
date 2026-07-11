@@ -13,15 +13,15 @@ Heavy AI work (repo indexing, risk analysis, changelog generation) runs in the c
 
 ## Tech stack
 
-| Layer | Choice |
-|---|---|
-| Framework | Next.js (App Router) |
-| Styling | Tailwind (layout) + MUI (data-heavy components) |
-| Auth | Auth.js — GitHub (repo access) + Google (easy sign-up) |
-| Database | Supabase (Postgres) |
-| Queue (producer) | BullMQ + Upstash Redis |
-| GitHub API | Octokit |
-| Hosting | Vercel |
+| Layer            | Choice                                                 |
+| ---------------- | ------------------------------------------------------ |
+| Framework        | Next.js (App Router)                                   |
+| Styling          | Tailwind (layout) + MUI (data-heavy components)        |
+| Auth             | Auth.js — GitHub (repo access) + Google (easy sign-up) |
+| Database         | Supabase (Postgres)                                    |
+| Queue (producer) | BullMQ + Upstash Redis                                 |
+| GitHub API       | Octokit                                                |
+| Hosting          | Vercel                                                 |
 
 ## Architecture
 
